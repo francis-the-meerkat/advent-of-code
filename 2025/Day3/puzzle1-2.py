@@ -1,4 +1,4 @@
-a = open("puzzle1.txt").read().splitlines() 
+a = open(0).read().splitlines() 
 
 def s(l):
     p = 0
