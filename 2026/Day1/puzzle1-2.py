@@ -1,4 +1,4 @@
-c,d,r = list(map(int, open(0).read().splitlines())), {}, 0
+c,d,r = list(map(int, open(0))), {}, 0
 for i in set(c):
     d[i] = c.count(i)
 r = sorted(d, key=lambda i: d[i])
