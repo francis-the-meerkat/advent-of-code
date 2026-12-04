@@ -1,6 +1,3 @@
-c,d,r = list(map(int, open(0))), {}, 0
-for i in set(c):
-    d[i] = c.count(i)
-r = sorted(d, key=lambda i: d[i])
-
+c = list(map(int, open(0)))
+r = sorted(set(c), key=c.count)
 print(r[-1]*r[-2]*r[-3], r[0]*r[1]*r[2], sep="\n")
